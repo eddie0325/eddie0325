@@ -1,28 +1,24 @@
 ## Hi, I am Eddie 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-1%2C552%20hrs%204%20mins-blue?style=flat)
-
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-920%20hrs%2025%20mins-blue?style=flat)
-
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                63 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
-🌆 Daytime                216 commits         ████████░░░░░░░░░░░░░░░░░   30.42 % 
-🌃 Evening                146 commits         █████░░░░░░░░░░░░░░░░░░░░   20.56 % 
-🌙 Night                  285 commits         ██████████░░░░░░░░░░░░░░░   40.14 % 
+🌞 Morning                506 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   06.77 % 
+🌆 Daytime                1597 commits        █████░░░░░░░░░░░░░░░░░░░░   21.37 % 
+🌃 Evening                1395 commits        █████░░░░░░░░░░░░░░░░░░░░   18.67 % 
+🌙 Night                  3974 commits        █████████████░░░░░░░░░░░░   53.19 % 
 ```
-📅 **I'm Most Productive on Tuesday** 
+📅 **I'm Most Productive on Sunday** 
 
 ```text
-Monday                   48 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   06.76 % 
-Tuesday                  376 commits         █████████████░░░░░░░░░░░░   52.96 % 
-Wednesday                131 commits         █████░░░░░░░░░░░░░░░░░░░░   18.45 % 
-Thursday                 33 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   04.65 % 
-Friday                   9 commits           ░░░░░░░░░░░░░░░░░░░░░░░░░   01.27 % 
-Saturday                 17 commits          █░░░░░░░░░░░░░░░░░░░░░░░░   02.39 % 
-Sunday                   96 commits          ███░░░░░░░░░░░░░░░░░░░░░░   13.52 % 
+Monday                   1030 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.78 % 
+Tuesday                  927 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.41 % 
+Wednesday                328 commits         █░░░░░░░░░░░░░░░░░░░░░░░░   04.39 % 
+Thursday                 536 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   07.17 % 
+Friday                   1415 commits        █████░░░░░░░░░░░░░░░░░░░░   18.94 % 
+Saturday                 625 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   08.36 % 
+Sunday                   2611 commits        █████████░░░░░░░░░░░░░░░░   34.94 % 
 ```
 
 
@@ -32,53 +28,61 @@ Sunday                   96 commits          ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    27 hrs 13 mins      █████████████████████░░░░   85.14 % 
-Markdown                 2 hrs 20 mins       ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
-YAML                     1 hr 23 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
-Swift                    41 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
-Text                     18 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.95 % 
+Markdown                 47 hrs 15 mins      ███████░░░░░░░░░░░░░░░░░░   29.66 % 
+Other                    39 hrs 25 mins      ██████░░░░░░░░░░░░░░░░░░░   24.73 % 
+Python                   26 hrs 56 mins      ████░░░░░░░░░░░░░░░░░░░░░   16.91 % 
+Text                     12 hrs 48 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.03 % 
+Bash                     12 hrs 21 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   07.76 % 
 
 🔥 Editors: 
-Claude Code              31 hrs 58 mins      █████████████████████████   100.00 % 
+Claude Code              114 hrs 39 mins     ██████████████████░░░░░░░   71.86 % 
+Codex Exec               36 hrs 27 mins      ██████░░░░░░░░░░░░░░░░░░░   22.85 % 
+Codex Vscode             8 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.27 % 
+Codex CLI                1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.02 % 
 
 💻 Operating System: 
-Mac                      31 hrs 58 mins      █████████████████████████   100.00 % 
+Mac                      156 hrs 20 mins     █████████████████████████   98.10 % 
+Windows                  3 hrs 2 mins        ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 31 hrs 58 mins (100.0%)
+⏱ AI Coding Time: 159 hrs 22 mins (100.0%)
 
-✍️ 96 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 118,689 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 42,635,885 Input Tokens, 1,313,160 Output Tokens
+🔤 339,135,304 Input Tokens, 38,992,379 Output Tokens
 
-💵 $370.71 Estimated AI Cost This Week
+💵 $4109.23 Estimated AI Cost This Week
 
-🧠 136 AI Sessions, 1457 AI Prompts
+🧠 1194 AI Sessions, 8049 AI Prompts
 
-Opus                     97 lines            █████████████████████████   100.00 % 
+GPT                      62,732 lines        █████████████░░░░░░░░░░░░   53.34 % 
+Opus                     45,949 lines        ██████████░░░░░░░░░░░░░░░   39.07 % 
+Sonnet                   8,923 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   07.59 % 
+Fable                    13 lines            ░░░░░░░░░░░░░░░░░░░░░░░░░   00.01 % 
+Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 24,636 characters per prompt
-🔁 Iterative Prompter — average 11 prompts per session
+📚 Verbose Prompter — average 4,614 characters per prompt
+🔁 Iterative Prompter — average 7 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
 
-**I Mostly Code in JavaScript** 
+**I Mostly Code in TypeScript** 
 
 ```text
-JavaScript               6 repos             █████████░░░░░░░░░░░░░░░░   35.29 % 
-TypeScript               5 repos             ███████░░░░░░░░░░░░░░░░░░   29.41 % 
-Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   17.65 % 
-C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
-Dockerfile               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+TypeScript               6 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
+JavaScript               6 repos             ████████░░░░░░░░░░░░░░░░░   33.33 % 
+Python                   3 repos             ████░░░░░░░░░░░░░░░░░░░░░   16.67 % 
+C++                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
+Dockerfile               1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   05.56 % 
 ```
 
 
 
 
- Last Updated on 01/11/2026 03:38:12 UTC
+ Last Updated on 24/12/2026 16:47:35 UTC
 <!--END_SECTION:waka-->
