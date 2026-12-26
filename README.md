@@ -1,6 +1,10 @@
 ## Hi, I am Eddie 👋
 
 <!--START_SECTION:waka-->
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C307%20hrs%2038%20mins-blue?style=flat)
+
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C842%20hrs%2017%20mins-blue?style=flat)
+
 **I'm a Night 🦉** 
 
 ```text
@@ -28,44 +32,44 @@ Sunday                   2611 commits        █████████░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 44 hrs 49 mins      ███████░░░░░░░░░░░░░░░░░░   28.11 % 
-Other                    34 hrs 23 mins      █████░░░░░░░░░░░░░░░░░░░░   21.57 % 
-Python                   32 hrs 18 mins      █████░░░░░░░░░░░░░░░░░░░░   20.26 % 
-Text                     13 hrs 27 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.44 % 
-Bash                     12 hrs 51 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.06 % 
+Markdown                 42 hrs 38 mins      ███████░░░░░░░░░░░░░░░░░░   26.72 % 
+Other                    34 hrs 25 mins      █████░░░░░░░░░░░░░░░░░░░░   21.57 % 
+Python                   32 hrs 53 mins      █████░░░░░░░░░░░░░░░░░░░░   20.61 % 
+Text                     13 hrs 49 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 % 
+Swift                    13 hrs 22 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.38 % 
 
 🔥 Editors: 
-Claude Code              116 hrs 7 mins      ██████████████████░░░░░░░   72.82 % 
-Codex Exec               38 hrs 26 mins      ██████░░░░░░░░░░░░░░░░░░░   24.11 % 
-Codex Vscode             4 hrs 40 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.93 % 
-Codex CLI                13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Claude Code              114 hrs 23 mins     ██████████████████░░░░░░░   71.69 % 
+Codex Exec               40 hrs 8 mins       ██████░░░░░░░░░░░░░░░░░░░   25.15 % 
+Codex Vscode             4 hrs 50 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.03 % 
+Codex CLI                12 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.13 % 
 
 💻 Operating System: 
-Mac                      155 hrs 12 mins     ████████████████████████░   97.33 % 
-Windows                  4 hrs 15 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Mac                      154 hrs 10 mins     ████████████████████████░   96.61 % 
+Windows                  5 hrs 24 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 159 hrs 27 mins (100.0%)
+⏱ AI Coding Time: 159 hrs 35 mins (100.0%)
 
-✍️ 114,853 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 97,336 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 316,216,711 Input Tokens, 36,499,804 Output Tokens
+🔤 269,781,742 Input Tokens, 31,557,403 Output Tokens
 
-💵 $3586.35 Estimated AI Cost This Week
+💵 $3050.89 Estimated AI Cost This Week
 
-🧠 1227 AI Sessions, 7665 AI Prompts
+🧠 1196 AI Sessions, 6810 AI Prompts
 
-GPT                      55,539 lines        ████████████░░░░░░░░░░░░░   47.50 % 
-Opus                     51,048 lines        ███████████░░░░░░░░░░░░░░   43.66 % 
-Sonnet                   10,345 lines        ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
+GPT                      49,637 lines        ████████████░░░░░░░░░░░░░   49.87 % 
+Opus                     40,157 lines        ██████████░░░░░░░░░░░░░░░   40.35 % 
+Sonnet                   9,729 lines         ██░░░░░░░░░░░░░░░░░░░░░░░   09.78 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 4,749 characters per prompt
+📚 Verbose Prompter — average 5,280 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -83,5 +87,5 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 25/12/2026 04:03:20 UTC
+ Last Updated on 26/12/2026 04:01:42 UTC
 <!--END_SECTION:waka-->
