@@ -1,9 +1,9 @@
 ## Hi, I am Eddie 👋
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C328%20hrs%2025%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C350%20hrs%204%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C865%20hrs%2022%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-1%2C889%20hrs%204%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
@@ -32,44 +32,44 @@ Sunday                   2611 commits        █████████░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Markdown                 45 hrs 43 mins      ███████░░░░░░░░░░░░░░░░░░   28.30 % 
-Python                   34 hrs 14 mins      █████░░░░░░░░░░░░░░░░░░░░   21.20 % 
-Other                    30 hrs 30 mins      █████░░░░░░░░░░░░░░░░░░░░   18.89 % 
-Swift                    14 hrs 38 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   09.06 % 
-Bash                     14 hrs 21 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.89 % 
+Markdown                 41 hrs 44 mins      ███████░░░░░░░░░░░░░░░░░░   27.36 % 
+Python                   32 hrs 25 mins      █████░░░░░░░░░░░░░░░░░░░░   21.26 % 
+Other                    29 hrs 40 mins      █████░░░░░░░░░░░░░░░░░░░░   19.46 % 
+Swift                    13 hrs              ██░░░░░░░░░░░░░░░░░░░░░░░   08.53 % 
+Bash                     12 hrs 56 mins      ██░░░░░░░░░░░░░░░░░░░░░░░   08.49 % 
 
 🔥 Editors: 
-Claude Code              116 hrs             ██████████████████░░░░░░░   71.80 % 
-Codex Exec               41 hrs 16 mins      ██████░░░░░░░░░░░░░░░░░░░   25.54 % 
-Codex Vscode             4 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.53 % 
-Codex CLI                13 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
+Claude Code              108 hrs 14 mins     ██████████████████░░░░░░░   70.97 % 
+Codex Exec               40 hrs 3 mins       ███████░░░░░░░░░░░░░░░░░░   26.26 % 
+Codex Vscode             4 hrs 4 mins        █░░░░░░░░░░░░░░░░░░░░░░░░   02.67 % 
+Codex CLI                8 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.10 % 
 
 💻 Operating System: 
-Mac                      155 hrs 46 mins     ████████████████████████░   96.41 % 
-Windows                  5 hrs 48 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   03.59 % 
+Mac                      144 hrs 16 mins     ████████████████████████░   94.59 % 
+Windows                  8 hrs 14 mins       █░░░░░░░░░░░░░░░░░░░░░░░░   05.41 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 161 hrs 34 mins (100.0%)
+⏱ AI Coding Time: 152 hrs 31 mins (100.0%)
 
-✍️ 93,350 lines written by AI, 0 lines written by hand (100.0% AI-written)
+✍️ 94,741 lines written by AI, 0 lines written by hand (100.0% AI-written)
 
-🔤 261,727,273 Input Tokens, 30,162,515 Output Tokens
+🔤 260,260,346 Input Tokens, 29,097,327 Output Tokens
 
-💵 $3034.24 Estimated AI Cost This Week
+💵 $2971.78 Estimated AI Cost This Week
 
-🧠 1177 AI Sessions, 6800 AI Prompts
+🧠 1178 AI Sessions, 6639 AI Prompts
 
-GPT                      47,594 lines        ████████████░░░░░░░░░░░░░   49.55 % 
-Opus                     38,208 lines        ██████████░░░░░░░░░░░░░░░   39.78 % 
-Sonnet                   10,247 lines        ███░░░░░░░░░░░░░░░░░░░░░░   10.67 % 
+GPT                      50,391 lines        █████████████░░░░░░░░░░░░   50.92 % 
+Opus                     38,422 lines        ██████████░░░░░░░░░░░░░░░   38.83 % 
+Sonnet                   10,142 lines        ███░░░░░░░░░░░░░░░░░░░░░░   10.25 % 
 Haiku                    0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
 🤖 AI-Driven — 100.0% of written lines came from AI
-📚 Verbose Prompter — average 5,578 characters per prompt
+📚 Verbose Prompter — average 5,956 characters per prompt
 🔁 Iterative Prompter — average 6 prompts per session
 🚀 High AI Trust — 0.0% of changed lines were hand-edited
 ```
@@ -87,5 +87,5 @@ Dockerfile               1 repo              █░░░░░░░░░░�
 
 
 
- Last Updated on 27/12/2026 03:44:47 UTC
+ Last Updated on 28/12/2026 04:07:44 UTC
 <!--END_SECTION:waka-->
